@@ -525,7 +525,7 @@ export default function App() {
                 checked={showOld}
                 onChange={event => setShowOld(event.target.checked)}
             />
-            显示旧时间轴 demo（Component / Vertical）
+            显示旧时间轴 demo（已弃用：Component / Vertical）
         </label>
 
         {showOld && <>

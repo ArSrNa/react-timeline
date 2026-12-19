@@ -4,6 +4,10 @@ import { PropsType, randomRGBColor } from './utils'
 
 const colors = new Array(20).fill(0).map(randomRGBColor);
 
+/**
+ * @deprecated 自 3.0.0 起不再维护，请使用 {@link TraceWaterfall}。
+ * 水平磁带模型仅支持单行时间与 `level` 堆叠，无法满足多轨并行、时间码与播放头跟随。
+ */
 export default function Component({
     items, currentTime, totalTime, scale = 1, indicator, itemStyle
 }: PropsType) {
