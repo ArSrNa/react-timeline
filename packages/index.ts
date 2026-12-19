@@ -22,8 +22,12 @@ import type {
     TraceWaterfallProps
 } from './waterfall';
 
+/**
+ * @deprecated 自 3.0.0 起不再维护，请改用 `TraceWaterfall`。
+ */
 export default Horizontal;
 export {
+    /** @deprecated 自 3.0.0 起不再维护，请改用 `TraceWaterfall`。 */
     Vertical,
     TraceWaterfall,
     buildRows,

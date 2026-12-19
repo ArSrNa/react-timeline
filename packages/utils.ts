@@ -7,6 +7,9 @@ export function randomRGBColor() {
     return `rgb(${r},${g},${b})`;
 }
 
+/**
+ * @deprecated 自 3.0.0 起不再维护，请使用 `TraceWaterfallProps`。
+ */
 export interface PropsType {
     /**时间轴 */
     items: itemsType[],
@@ -22,6 +25,9 @@ export interface PropsType {
     indicator?: HTMLAttributes<HTMLDivElement>
 }
 
+/**
+ * @deprecated 自 3.0.0 起不再维护，请使用 `TimelineClip`。
+ */
 export interface itemsType {
     /**时间点（自定义时间点，可以是毫秒也可以是秒，由时间轴totalTime控制） [起始,结束] 或 起始 */
     time: number[] | number,

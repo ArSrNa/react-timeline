@@ -4,6 +4,10 @@ import { PropsType, randomRGBColor } from './utils'
 
 const colors = new Array(20).fill(0).map(randomRGBColor);
 
+/**
+ * @deprecated 自 3.0.0 起不再维护，请使用 {@link TraceWaterfall} 的 `followMode`。
+ * 垂直时间线仅支持单序列滚动，无法满足多轨并行与时间码展示。
+ */
 export default function Component({
     items, currentTime, totalTime, scale = 1, indicator, itemStyle, prev = 2,
     height,

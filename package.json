@@ -1,6 +1,6 @@
 {
   "name": "react-av-timeline",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "author": "ArSrNa",
   "repository": {
     "type": "git",
@@ -45,10 +45,9 @@
   },
   "description": "React 音视频时间线组件，含导播瀑布时间线",
   "files": [
-    "dist",
-    "image"
+    "dist"
   ],
-  "homepage": "https://os.arsrna.cn/demo/nodejs/react-timeline",
+  "homepage": "https://os-demo.arsrna.cn/?path=/docs/react-av-timeline-%E7%80%91%E5%B8%83%E6%97%B6%E9%97%B4%E7%BA%BF--docs",
   "keywords": [
     "slider",
     "react",
